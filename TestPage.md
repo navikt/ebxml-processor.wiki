@@ -1,1 +1,1 @@
-Wow testpage for docs!!! Thanks doc!
+Thanks doc!
